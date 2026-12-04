@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 This is my file
+=======
+hello guys, How are you? 
+>>>>>>> 81b58835851a4e16061b239e8ee9804a3cb12299
